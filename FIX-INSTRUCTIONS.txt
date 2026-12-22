@@ -1,0 +1,11 @@
+ARYA SAMAJ DOGHAT — IMAGE PATH FIX
+
+This folder contains the website files plus the assets.zip you uploaded.
+The collage images are .jpeg (lowercase), not .PNG. The homepage image loader now uses the exact .jpeg extension.
+
+IMPORTANT:
+- Keep the assets folder alongside index.html, style.css, app.js, and activities.js.
+- Upload/commit the contents of this folder to the same GitHub repository folder that currently contains your website files (the /web/ project root).
+- Do not upload the outer folder itself as a nested folder.
+- This uploaded assets archive contains HeroSectionCollage/event-01.jpeg through event-17.jpeg, Swami.png, and 13.jpeg.
+- It does NOT contain assets/members or assets/ebooks, so those separate photos/PDFs must be added if you want those sections to show them.

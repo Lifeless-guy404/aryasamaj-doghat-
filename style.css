@@ -15,6 +15,7 @@
     --color-border: #e6e1d5;
 
     --font-main: "Noto Sans Devanagari", "Mangal", sans-serif;
+    --font-heading: "Mangal", "Noto Sans Devanagari", sans-serif;
 }
 
 
@@ -34,6 +35,9 @@ body {
     font-family: var(--font-main);
     line-height: 1.7;
 }
+
+/* Typography: Mangal for headings, Noto Sans Devanagari for reading text. */
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }
 
 /* Header */
 
@@ -1001,30 +1005,7 @@ body {
 .quote-mark { display: block; font-family: Georgia, serif; font-size: 3rem; color: var(--color-saffron); line-height: .7; }
 .quote-box p#dayanand-quote { color: #173525; font-size: 1.1rem; font-weight: 700; line-height: 1.8; min-height: 2em; }
 .quote-attribution { display: block; margin-top: 8px; color: var(--color-saffron); font-weight: 800; }
-.quote-source { display: block; margin-top: 3px; color: var(--color-muted); font-size: .82rem; }
 .quote-hint { margin-top: 8px; color: var(--color-muted); font-size: .78rem; font-weight: 400; }
-
-/* Subtle quote transition: a short fade and small vertical shift. */
-#dayanand-quote,
-#dayanand-quote-source,
-.quote-attribution {
-    opacity: 1;
-    transform: translateY(0);
-    transition: opacity 180ms ease, transform 180ms ease;
-}
-.quote-box.is-changing #dayanand-quote,
-.quote-box.is-changing #dayanand-quote-source,
-.quote-box.is-changing .quote-attribution {
-    opacity: 0;
-    transform: translateY(4px);
-}
-@media (prefers-reduced-motion: reduce) {
-    #dayanand-quote,
-    #dayanand-quote-source,
-    .quote-attribution {
-        transition: none;
-    }
-}
 
 .members-section { padding: 86px 7%; background: var(--color-bg); }
 .members-heading { text-align: center; margin: 0 auto 65px; }
@@ -1363,7 +1344,7 @@ body {
 .cover-symbol {
     margin: 19px 0 13px;
     color: #f0cc8b;
-    font-family: "Noto Serif Devanagari", serif;
+    font-family: var(--font-heading);
     font-size: 39px;
     line-height: 1.4;
 }
@@ -1372,7 +1353,7 @@ body {
     max-width: 100%;
     margin: 0;
     color: #fff8e7;
-    font-family: "Noto Serif Devanagari", serif;
+    font-family: var(--font-heading);
     font-size: 21px;
     font-weight: 600;
     line-height: 1.6;
@@ -1416,7 +1397,7 @@ body {
 .ebook-info h3 {
     margin: 13px 0 7px;
     color: var(--ebook-green);
-    font-family: "Noto Serif Devanagari", serif;
+    font-family: var(--font-heading);
     font-size: 18px;
     font-weight: 700;
     line-height: 1.6;
@@ -1544,3 +1525,239 @@ body {
         transform: none;
     }
 }
+
+
+/* =====================================================
+   MOBILE REFINEMENTS — layout safety and touch spacing
+   Added after the original styles so these rules win.
+===================================================== */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img, video, iframe {
+  max-width: 100%;
+}
+
+main, section, article, header, footer, nav, div {
+  min-width: 0;
+}
+
+/* Registration panel */
+.registration-card {
+  max-width: 900px;
+  margin: 0 auto 58px;
+  padding: clamp(24px, 5vw, 44px);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffdf8, #f1eadb);
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(32, 43, 36, .06);
+}
+.registration-eyebrow {
+  margin-bottom: 8px;
+  color: var(--color-saffron);
+  font-weight: 800;
+}
+.registration-card h2 {
+  margin-bottom: 12px;
+  color: var(--color-primary-dark);
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  line-height: 1.4;
+}
+.registration-card > p:not(.registration-eyebrow) {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--color-muted);
+  line-height: 1.9;
+}
+.registration-button { margin-top: 22px; gap: 8px; }
+.member-register { padding: 0 7%; }
+
+/* Footer */
+.site-footer {
+  margin-top: 80px;
+  padding: 58px 7% 18px;
+  background: #173525;
+  color: #f8f6ef;
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(150px, .7fr) minmax(200px, .9fr);
+  gap: 42px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #fffdf8;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+.footer-brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid #d99a5d;
+  border-radius: 50%;
+  color: #efc58d;
+  font-size: 1.4rem;
+}
+.footer-brand-block > p:first-of-type {
+  margin-top: 15px;
+  color: #efc58d;
+  font-weight: 700;
+}
+.footer-description, .footer-connect-block p {
+  max-width: 360px;
+  margin-top: 9px;
+  color: rgba(255,253,248,.74);
+  line-height: 1.9;
+  font-size: .92rem;
+}
+.footer-links-block, .footer-connect-block { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
+.footer-links-block h3, .footer-connect-block h3 { margin-bottom: 7px; color: #efc58d; font-size: 1.05rem; }
+.footer-links-block a, .footer-register-link { color: rgba(255,253,248,.82); text-decoration: none; font-size: .92rem; }
+.footer-links-block a:hover, .footer-register-link:hover { color: #efc58d; }
+.footer-register-link { margin-top: 5px; font-weight: 800; }
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  max-width: 1200px;
+  margin: 42px auto 0;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255,255,255,.16);
+  color: rgba(255,253,248,.62);
+  font-size: .78rem;
+}
+.creator-credit { white-space: nowrap; }
+.creator-credit strong { color: #f4d2ad; font-weight: 700; }
+
+/* Tablet and phone layouts */
+@media (max-width: 760px) {
+  .site-header {
+    padding: 14px 5%;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .brand-name { font-size: 1.05rem; }
+  .main-nav { gap: 8px 16px; }
+  .main-nav a { font-size: .86rem; }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) !important;
+    min-height: auto;
+    padding: 48px 5% 24px;
+    gap: 18px;
+  }
+  .hero h1 { font-size: clamp(2rem, 8.5vw, 3rem); line-height: 1.35; }
+  .hero-description { font-size: .98rem; line-height: 1.85; }
+  .hero-visual {
+    width: 100% !important;
+    max-width: 100%;
+    height: clamp(260px, 78vw, 390px);
+    margin: 0 !important;
+    justify-self: stretch;
+    overflow: hidden;
+  }
+  .photo-track { width: 32%; }
+  .track-one { left: 43%; }
+  .track-two { right: 0; }
+  .photo-track img { width: 100%; height: 105px; }
+  .swami-portrait {
+    left: 3%;
+    top: 50%;
+    width: 42%;
+    max-width: 210px;
+    transform: translateY(-50%);
+  }
+  .hero-actions { gap: 10px; }
+  .hero-actions .button { flex: 1 1 auto; }
+
+  #about .purpose-content {
+    width: auto !important;
+    max-width: 100%;
+    margin: 0 !important;
+    padding: 42px 6%;
+  }
+  #about .purpose-paragraph-description {
+    font-size: 1rem !important;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  #aim.uddeshya-section {
+    width: auto;
+    max-width: 100%;
+    margin: 0 !important;
+    padding: 42px 6%;
+  }
+  #aim .uddeshya-paragraph-description {
+    font-size: 1rem !important;
+    line-height: 1.9;
+  }
+
+  .yagya-events, .knowledge-section, .members-section { padding: 48px 5%; }
+  .featured-slide, .knowledge-slide, .dayanand-slide { grid-template-columns: minmax(0, 1fr); }
+  .featured-slide img { height: min(72vw, 300px); }
+  .featured-slide-copy { padding: 22px; }
+  .knowledge-copy { padding: 24px 20px; }
+  .knowledge-placeholder { font-size: .98rem; line-height: 1.9; }
+  .dayanand-portrait { min-height: 230px; max-height: 270px; }
+  .dayanand-portrait img { max-height: 250px; }
+  .knowledge-controls { flex-wrap: wrap; gap: 10px; }
+  .knowledge-controls button { min-height: 42px; padding: 9px 12px; font-size: .88rem; }
+
+  .office-bearer, .office-bearer-reverse { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 28px 0; }
+  .office-bearer-reverse .office-copy, .office-bearer-reverse .office-photo { order: initial; }
+  .office-photo, .office-bearer-reverse .office-photo { justify-self: center; width: min(100%, 240px); height: 270px; }
+  .members-heading { margin-bottom: 32px; }
+  .members-heading h2 { font-size: clamp(2rem, 9vw, 3.2rem); }
+  .member-register { padding: 0 5%; }
+  .member-list-wrap { padding: 15px; }
+
+  .ebook-library { padding: 52px 5% 42px; }
+  .ebook-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .ebook-card { min-width: 0; }
+  .ebook-cover { min-height: 205px; }
+  .ebook-info { padding: 15px; }
+  .ebook-info h3 { font-size: 1rem; }
+  .ebook-button, .ebook-download { font-size: .78rem; padding: 9px 7px; }
+
+  .footer-main { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 20px; }
+  .footer-brand-block { grid-column: 1 / -1; }
+  .site-footer { margin-top: 58px; padding: 42px 6% 16px; }
+  .footer-bottom { margin-top: 30px; flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 420px) {
+  .site-header { padding: 13px 4%; }
+  .main-nav { column-gap: 12px; row-gap: 6px; }
+  .main-nav a { font-size: .8rem; }
+  .hero { padding-left: 5%; padding-right: 5%; }
+  .hero-visual { height: 270px; }
+  .photo-track img { height: 82px; border-radius: 10px; }
+  .swami-portrait { width: 44%; left: 1%; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .button { width: 100%; }
+  .archive-category > summary, .archive-year > summary { padding: 12px; font-size: .92rem; }
+  .archive-gallery { grid-template-columns: minmax(0, 1fr); }
+  .ebook-grid { grid-template-columns: minmax(0, 1fr); max-width: 340px; margin: 0 auto; }
+  .ebook-cover { min-height: 230px; }
+  .footer-main { grid-template-columns: minmax(0, 1fr); }
+  .footer-brand-block { grid-column: auto; }
+  .footer-bottom { font-size: .72rem; }
+  .creator-credit { white-space: normal; }
+}
+
+/* Quote source and subtle quote transition. */
+.quote-source { display: block; margin-top: 3px; color: var(--color-muted); font-size: .82rem; }
+#dayanand-quote, #dayanand-quote-source, .quote-attribution { opacity: 1; transform: translateY(0); transition: opacity 180ms ease, transform 180ms ease; }
+.quote-box.is-changing #dayanand-quote, .quote-box.is-changing #dayanand-quote-source, .quote-box.is-changing .quote-attribution { opacity: 0; transform: translateY(4px); }
+@media (prefers-reduced-motion: reduce) { #dayanand-quote, #dayanand-quote-source, .quote-attribution { transition: none; } }

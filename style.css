@@ -350,7 +350,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }
     }
 
     .swami-portrait {
-        width: 55%;
+        width: 58%  ;
     }
 
     .visual-panel {
@@ -1323,16 +1323,29 @@ body {
         #303f47;
 }
 
-.cover-atharved {
+.cover-atharved1 {
     background:
         radial-gradient(ellipse at center, rgba(139, 121, 100, 0.2), transparent 65%),
         #4a4a4a;
 }
 
-.cover-yajurved {
+.cover-atharved2 {
     background:
         radial-gradient(ellipse at center, rgba(139, 121, 100, 0.2), transparent 65%),
         #4a4a4a;
+}
+
+/* Dedicated Veda cover colours */
+.cover-yajurved {
+    background:
+        radial-gradient(ellipse at center, rgba(116, 174, 163, 0.28), transparent 66%),
+        #244b50;
+}
+
+.cover-samved {
+    background:
+        radial-gradient(ellipse at center, rgba(133, 157, 207, 0.30), transparent 66%),
+        #303b63;
 }
 
 .cover-label {
@@ -1434,7 +1447,7 @@ body {
 .ebook-button {
     margin-top: auto;
     background: var(--ebook-green);
-    color: #fffdf7;
+    color: #ff6c16  ;
 }
 
 .ebook-button:hover {

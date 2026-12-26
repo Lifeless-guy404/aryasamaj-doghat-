@@ -1,31 +1,67 @@
-==========ARYA SAMAJ DOGHAT==========
+# आर्य समाज दोघट | Arya Samaj Doghat
 
-WARNING: If you are not the owner/operator of this program,
-please do not proceed if you do not know what you are doing.
+\<p align="center">
+&#x20; \<strong>Preserving heritage · Sharing Vedic knowledge · Serving society\</strong>
+\</p>
 
-*ONLINE HACKERS/BREACHES WHO HAVE BROKE IN THE SYSTEM WILL BE LEGALLY 
-PUNISHED, ANY CERTAIN ACTIVITY WILL RESULT IN LEGAL ACTIONS.*
+\<p align="center">   A digital platform dedicated to the history, activities, literature and community work of Arya Samaj Doghat, India. \</p>
 
-This is the official Website for Arya Samaj Doghat Rural, Baghpat - 250 622, Uttar Pradesh
-This is mantained and operated by LocalUser:Lenovo or Archit Sharma, Github:Lifeless-guy404.
+\<p align="center">   \<img src="assets/github-banner.png" alt="Arya Samaj Doghat" width="100%"> \</p>
 
-Post development initialising, these files including:
-1. index.html
-2. app.js
-3. style.css
-4. assets
-5. README.md
-WILL NOT BE CHANGED/EDITED/DELETED/MOVED OR REPLACED BY ANY MEANS OR REASONS.
+\<p align="center">   ![HTML5]\([https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white))   ![CSS3]\([https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white))   ![JavaScript]\([https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black))   ![GitHub Pages]\([https://img.shields.io/badge/Hosting-GitHub%20Pages-222222?style=for-the-badge&logo=github](https://img.shields.io/badge/Hosting-GitHub%20Pages-222222?style=for-the-badge\&logo=github)) \</p>
 
-The exception conditions for index.html, README.md and assets include the following:
-1. The operator should be LocalUser:Lenovo or Archit Sharma, Github:Lifeless-guy404.
-2. Only specific sections of code including 
-    index.html: Names of Members; Databases; Event images placeholders; 
-    assets: Event images; Event Notice; Invitations; Other Notices 
-    README.md:Changelog reports; 
-   Can be added.
+---
 
-==========CHANGELOGS==========
+## About the Project
 
-v0.01 :
+The official website of Arya Samaj Doghat is a community-focused digital platform created to preserve its history, document its activities and make Vedic literature more accessible.
 
+Established in 1974, Arya Samaj Doghat has a history of Vedic education, community gatherings, yajnas and social engagement.
+
+This website brings that heritage into one accessible place.
+
+## Features
+
+- **Organisation History** — an interactive historical timeline.
+- **About Arya Samaj** — introductions to Arya Samaj and Swami Dayanand Saraswati.
+- **Activities & Events** — records, photographs and event information.
+- **Vedic Library** — access to selected Vedic literature and books.
+- **Community Information** — office-bearers and organisational details.
+- **Registration** — a way for interested visitors to connect with the organisation.
+- **Responsive Design** — layouts designed for desktop, tablet and mobile.
+
+## Technology
+
+| Technology | Purpose                              |
+| ---------- | ------------------------------------ |
+| HTML5      | Website structure                    |
+| CSS3       | Visual design and responsive layouts |
+| JavaScript | Interactions and animations          |
+| GitHub     | Source-code management               |
+
+## Project History
+
+| Year          | Milestone                           |
+| ------------- | ----------------------------------- |
+| 1971          | Vedic library established in Doghat |
+| 1974          | Arya Samaj Doghat established       |
+| 27 March 1977 | Organisational registration         |
+| 2026–27       | Digital website development         |
+
+## Design Philosophy
+
+The website uses a visual language inspired by traditional Vedic and Indian aesthetics:
+
+- Deep green for heritage and stability.
+- Saffron accents for warmth and tradition.
+- Warm cream backgrounds for readability.
+- Mangal and Noto Sans Devanagari typography.
+- Subtle animations and carefully organised layouts.
+
+## Acknowledgements
+
+Created to document and share the work and history of Arya Samaj Doghat, with contributions and historical information from the organisation and its members.
+
+---
+
+\<p align="center">   \<strong>आर्य समाज दोघट\</strong>\<br>   \<em>ज्ञान · सेवा · सद्भाव\</em> \</p>
